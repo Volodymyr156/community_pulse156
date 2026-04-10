@@ -1,0 +1,17 @@
+.venv
+lessons
+.idea
+__pycache__/
+
+venv
+env
+.env
+.env.*
+.vscode
+
+
+*.db
+index.html
+HW_2.py
+HW_3.py
+
